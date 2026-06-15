@@ -25,7 +25,7 @@ This initial setup guide covers how to flash MainsailOS onto a Raspberry Pi 3B u
 1. Turn on your Raspberry Pi, wait a couple minutes for pi to setup, open your Mac terminal, and SSH into it:
 ```bash
    ssh username@<your_pi_ip_or_hostname>
-
+```
  
 2. Navigate to the Klipper directory:
 ```bash
@@ -88,7 +88,7 @@ This initial setup guide covers how to flash MainsailOS onto a Raspberry Pi 3B u
 4. Open a web browser on your Mac and type your Pi's IP address or hostname into the address bar to open the Mainsail interface (e.g., `http://raspberrypithree.local`).
 5. Click on the **Machine** (wrench/gears icon) tab in the left sidebar menu.
 6. Create a new file or edit the existing configuration file and name it exactly: `printer.cfg`.
-7. Paste the baseline setup block for your mainboard from the [configs folder](configs):
+7. Paste the baseline setup block for your mainboard from the [configs folder](../configs):
    - Baseline configuration for ender 3 regular: <https://github.com/Klipper3d/klipper/blob/master/config/generic-bigtreetech-skr-mini-e3-v2.0.cfg>
 8. At the very top of your `printer.cfg` file, add this line to make mainsail interface work with your printer:
 ```
